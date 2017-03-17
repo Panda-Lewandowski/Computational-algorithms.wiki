@@ -11,12 +11,12 @@
 *OUT*: real y(x), y(x) at interpolation, absolute error, ratio error, Newton's polinome error <br>
 <br>
 **Task 2**: Solve a system of implicitly defined functions by inverse interpolation <br>
-*IN*: ??? <br>
-*OUT*: ??? <br>
+*IN*: system <br>
+*OUT*: x,y <br>
 <br>
 **Task 3**: Multidimensional interpolation <br>
-*IN*: ??? <br>
-*OUT*: ??? <br>
+*IN*: x, y, borders, the degree of the polynomial of x and y <br>
+*OUT*: real z(x, y), z(x, y) at interpolation, absolute error <br>
 <br>
 **Task 4**: Spline interpolation<br>
 _COMMENT:_ This method uses a solution of system of linear equations using the sweep method <br>
