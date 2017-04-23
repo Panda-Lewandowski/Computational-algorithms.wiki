@@ -1,4 +1,3 @@
-# Lab 1 
 
      Calculate the integral of implicit function with limits of integration from 0 to 2:
 ![Imgur](http://i.imgur.com/tRdMZBN.png)
