@@ -1,4 +1,3 @@
-# Lab 2
 ## Task 1
   ### Newton polynomial
    
